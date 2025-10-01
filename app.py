@@ -101,11 +101,11 @@ def search_variable(
 
     return [column for column in dataset.columns if keyword in column]
 
-TEST_CLIENT_ID  : str = "NGE0NDJlZjk0ZjY5Y2RlODAxZWUxYzczODFjYw"
-TEST_NAME_ID    : str = "PHRADMIN"
-TEST_COMPANY_ID : str = "bancodecreT2"
+TEST_CLIENT_ID  : str = os.environ["clientID"]
+TEST_NAME_ID    : str = os.environ["userAPI"]
+TEST_COMPANY_ID : str = os.environ["companyID"]
 
-URL_BASE: str = "https://api41preview.sapsf.com"
+URL_BASE: str = os.environ["apiSFSF"]
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # Rutas a los archivos dentro de la carpeta auth
