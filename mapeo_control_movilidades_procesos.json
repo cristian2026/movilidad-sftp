@@ -1,0 +1,99 @@
+{
+    "EmpJob": {
+        "userId"        : "ID de Persona",
+        "position"      : "ID de Posición",
+        "eventReason"   : "ID de Tipo de Movilidad",
+        "location"      : "ID de Centro de Trabajo",
+        "department"    : "ID de Unidad Organizativa",
+        "costCenter"    : "ID de Centro de Costo",
+        "jobCode"       : "ID de Cargo",
+        "payGrade"      : "ID de Nivel de Cargo",
+        "company"       : "ID de Empresa",
+        "standardHours" : "Número de Horas",
+        "managerId"     : "ID de Jefe Directo",
+
+        "seqNumber"     : "seqNumber",
+        "startDate"     : "Fecha de Inicio"
+    },
+
+    "FOCompany": {
+        "cust_AgrupadordeEmpresa" : "ID de Agrupador de Empresa",
+        "externalCode"            : "ID de Empresa",
+        "name"                    : "Empresa"
+    },
+
+    "FOCostCenter": {
+        "externalCode" : "ID de Centro de Costo",
+        "name"         : "Centro de Costo"
+    },
+
+    "FODepartment": {
+        "externalCode" : "ID de Unidad Organizativa",
+        "name"         : "Unidad Organizativa"
+    },
+
+    "FOEventReason": {
+        "externalCode" : "ID de Tipo de Movilidad",
+        "name"         : "Tipo de Movilidad"
+    },
+
+    "FOJobCode": {
+        "externalCode"   : "ID de Cargo",
+        "name"           : "Cargo",
+        "cust_estamento" : "Estamento"
+    },
+
+    "FOLocation": {
+        "externalCode" : "ID de Centro de Trabajo",
+        "name"         : "Centro de Trabajo"
+    },
+
+    "FOPayGrade": {
+        "externalCode" : "ID de Nivel de Cargo",
+        "paygradeLevel" : "Nivel de Cargo"
+    },
+
+    "PerNationalId": {
+        "nationalId"       : "RUT de Persona",
+        "personIdExternal" : "ID de Persona"
+    },
+
+    "PerPersonal" : {
+        "formalName"       : "Persona",
+        "personIdExternal" : "ID de Persona"
+    },
+
+    "Position": {
+        "code"                      : "ID de Posición",
+        "cust_CodigodeReferencia"   : "Código de Referencia",
+        "externalName_defaultValue" : "Posición",
+        "standardHours"             : "Número de Horas de Posición"
+    },
+
+    "EmpWfRequest" : {
+        "wfRequestId" : "wfRequestId",
+        "subjectId"   : "ID de Persona",
+        "effectiveDate" : "effectiveDate",
+        "eventReason"  : "ID de Tipo de Movilidad"
+    },
+
+    "WfRequest" : {
+        "wfRequestId"     : "wfRequestId",
+        "status"          : "Estado de Movilidad",
+        "createdDateTime" : "Fecha de Aplicación de Movilidad"
+    },
+
+    "WfRequestComments": {
+        "wfRequestId"     :"wfRequestId",
+        "createdDateTime" :"Fecha de Solicitud de Movilidad",
+        "comments"        :"comments"
+    },
+
+    "WfRequestStep" : {
+        "wfRequestId"          :"wfRequestId",
+        "wfRequestStepId"      : "wfRequestStepId",
+        "lastModifiedDateTime" : "Fecha de Aprobación de Movilidad",
+        "createdBy"            : "ID Solicitante de Movilidad",
+        "lastModifiedBy"       : "ID Primer Aprobador de Movilidad"
+    }
+}

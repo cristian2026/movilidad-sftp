@@ -1,0 +1,119 @@
+{
+    "EmpEmployment": {
+        "userId": "ID de Persona"},
+        
+    "EmpJob": {
+        "userId"         : "ID de Persona",
+        "company"        : "ID de Empresa",
+        "position"       : "ID de Posición",
+        "location"       : "ID de Centro de Trabajo",
+        "department"     : "ID de Unidad Organizativa",
+        "costCenter"     : "ID de Centro de Costo",
+        "jobCode"        : "ID de Cargo",
+        "customString15" : "Estado de la Posición",
+        "customString17" : "Tipo de Sobredotación",
+        "managerId"      : "ID de Jefe Directo",
+        "businessUnit"   : "ID de Gerencia",
+        "division"       : "ID de Fondo",
+        
+        "seqNumber"      : "seqNumber",
+        "startDate"      : "Fecha de Inicio",
+        "payGrade"       : "ID de Nivel de Cargo"
+    },
+
+    "EmpCompensation": {
+        "userId"         : "ID de Persona",
+        "startDate"      : "Fecha de Inicio",
+        "seqNumber"      : "seqNumber",
+        "eventReason"    : "ID de Tipo de Movilidad"
+    },
+
+    "PerPersonal" : {
+        "personIdExternal" : "ID de Persona",
+        "formalName"       : "Persona"},
+    
+    "PerNationalId": {
+        "personIdExternal" : "ID de Persona",
+        "nationalId"       : "RUT de Persona"},
+    
+    "FOPayGrade": {
+        "externalCode":"ID de Nivel de Cargo",
+        "paygradeLevel":"Nivel de Cargo"},
+    
+    "FOEventReason": {
+        "externalCode" : "ID de Tipo de Movilidad",
+        "name"         : "Tipo de Movilidad"},
+    
+    "EmpPayCompRecurring": {
+        "userId"    : "ID de Persona",
+        "seqNumber" : "seqNumber",
+        "startDate" : "Fecha de Inicio",
+        "payComponent": {
+            "1000": "Sueldo Base",
+            "1030": "Gratificación",
+            "1060": "Bono Gestión",
+            "1070": "Asignación por Traslado",
+            "1101": "Asignación de Movilización Provincia",
+            "1102": "Asignación de Movilización Santiago",
+            "1190": "Asignación de Caja"},
+        "paycompvalue": "paycompvalue"},
+
+    "FOCompany": {
+        "externalCode"            : "ID de Empresa",
+        "name"                    : "Empresa",
+        "cust_AgrupadordeEmpresa" : "ID de Agrupador de Empresa"},
+
+    "FOCostCenter": {
+        "externalCode" : "ID de Centro de Costo",
+        "name"         : "Centro de Costo"},
+
+    "FODepartment": {
+        "externalCode"     : "ID de Unidad Organizativa",
+        "name"             : "Unidad Organizativa",
+        "cust_Dependencia" : "ID de Dependencia"},
+
+    "FOLocation": {
+        "externalCode" : "ID de Centro de Trabajo",
+        "name"         : "Centro de Trabajo"},
+
+    "FOJobCode": {
+        "externalCode"   : "ID de Cargo",
+        "name"           : "Cargo",
+        "cust_estamento" : "ID de Estamento"},
+
+    "Position": {
+        "code"                      : "ID de Posición",
+        "externalName_defaultValue" : "Posición",
+        "cust_CodigodeReferencia"   : "Código de Referencia"},
+
+    "FOBusinessUnit":{
+        "externalCode" : "ID de Gerencia",
+        "name"         : "Gerencia"},
+        
+    "FODivision":{
+        "externalCode" : "ID de Fondo",
+        "name"         : "Fondo"   },
+    
+    "EmpWfRequest" : {
+        "wfRequestId" : "wfRequestId",
+        "subjectId"   : "ID de Persona",
+        "effectiveDate" : "effectiveDate",
+        "eventReason"  : "ID de Tipo de Movilidad"},
+
+    "WfRequest" : {
+        "wfRequestId"     : "wfRequestId",
+        "status"          : "Estado de Movilidad",
+        "createdDateTime" : "Fecha de Aplicación de Movilidad"},
+
+    "WfRequestComments": {
+        "wfRequestId"     :"wfRequestId",
+        "createdDateTime" :"Fecha de Solicitud de Movilidad",
+        "comments"        :"comments"},
+
+    "WfRequestStep" : {
+        "wfRequestId"          :"wfRequestId",
+        "wfRequestStepId"      : "wfRequestStepId",
+        "lastModifiedDateTime" : "Fecha de Aprobación de Movilidad",
+        "createdBy"            : "ID Solicitante de Movilidad",
+        "lastModifiedBy"       : "ID Primer Aprobador de Movilidad"}
+}
